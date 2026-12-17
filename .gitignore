@@ -1,0 +1,21 @@
+# Залежності
+node_modules/
+
+# Результати збирання
+dist/
+
+# Тимчасові файли
+.vite/
+
+# Змінні середовища
+.env
+.env.*
+!.env.example
+
+# Службові файли системи
+.DS_Store
+Thumbs.db
+
+# Журнали
+*.log
+npm-debug.log*
