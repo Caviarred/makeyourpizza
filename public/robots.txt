@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://Caviarred.github.io/makeyourpizza/sitemap.xml
