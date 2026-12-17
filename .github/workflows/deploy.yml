@@ -1,0 +1,53 @@
+name: Deploy MakeYourPizza to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Отримання коду
+        uses: actions/checkout@v7
+
+      - name: Налаштування Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Встановлення залежностей
+        run: npm ci
+
+      - name: Збирання проєкту
+        run: npm run build
+
+      - name: Налаштування GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Завантаження результату збирання
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./dist
+
+      - name: Публікація сайту
+        id: deployment
+        uses: actions/deploy-pages@v5
