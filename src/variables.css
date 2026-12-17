@@ -1,0 +1,48 @@
+/* Дизайн-специфікація MYP */
+:root {
+    --color-bg: #FFF8EF;
+    --color-text: #2A1A14;
+    --color-accent: #D03B29;
+    --color-muted: #6E5A50;
+    --color-white: #FFFFFF;
+    --color-border: #E8DAD0;
+    --color-accent-hover: #AB2F21;
+    --color-accent-active: #8E271C;
+    --color-focus: #2A1A14;
+
+    --font-title: 'Lora', serif;
+    --font-body: 'Inter', sans-serif;
+    --size-h1: 48px;
+    --size-h2: 32px;
+    --size-h3: 24px;
+    --size-text-large: 18px;
+    --size-body: 16px;
+    --size-small: 13px;
+
+    --step: 8px;
+    --container: 1200px;
+    --text-width: 640px;
+    --radius-button: 24px;
+    --border-width: 1px;
+    --focus-width: 3px;
+    --focus-offset: 4px;
+    --nav-gap: 32px;
+    --letter-spacing: 0.12em;
+    --lift: -3px;
+    --motion-time: 0.25s;
+    --hero-duration: 0.6s;
+    --hero-delay: 0.15s;
+    --hero-move: 24px;
+    --color-surface: #FFFFFF;
+    --color-surface-soft: #FFF3F0;
+    --radius-card: 18px;
+    --radius-image: 14px;
+    --card-gap: 2%;
+    --card-width: 32%;
+    --card-padding: 16px;
+    --image-panel-height: 195px;
+    --shadow-card: 0 8px 24px rgba(42, 26, 20, 0.08);
+    --shadow-card-hover: 0 16px 32px rgba(208, 59, 41, 0.16);
+    --shadow-button-hover: 0 10px 18px rgba(208, 59, 41, 0.22);
+    --color-focus-shadow: rgba(208, 59, 41, 0.12);
+}
