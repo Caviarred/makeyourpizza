@@ -4,7 +4,7 @@ export const products = [
         title: 'Гавайська',
         text: 'Соус пілаті, ананаси, сир моцарела, мариноване куряче філе.',
         price: 270,
-        image: '/images/pizza-hawaiian.jpg',
+        image: `${import.meta.env.BASE_URL}images/pizza-hawaiian.jpg`,
         alt: 'Гавайська піца з ананасами, моцарелою та курячим філе',
     },
     {
@@ -12,7 +12,7 @@ export const products = [
         title: 'Пепероні',
         text: 'Сирокопчена пепероні, сир моцарела та томатний соус.',
         price: 265,
-        image: '/images/pizza-pepperoni.jpg',
+        image: `${import.meta.env.BASE_URL}images/pizza-pepperoni.jpg`,
         alt: 'Піца пепероні з моцарелою та томатним соусом',
     },
     {
@@ -20,7 +20,7 @@ export const products = [
         title: 'Грибна',
         text: 'Білий соус, моцарела, шампіньйони та сир Дорблю.',
         price: 265,
-        image: '/images/pizza-mushroom.jpg',
+        image: `${import.meta.env.BASE_URL}images/pizza-mushroom.jpg`,
         alt: 'Грибна піца з моцарелою та сиром Дорблю',
     },
     {
@@ -28,7 +28,7 @@ export const products = [
         title: 'BBQ з куркою',
         text: 'Куряче філе, моцарела, кукурудза, червона цибуля та соус барбекю.',
         price: 295,
-        image: '/images/pizza-bbq-chicken.jpg',
+        image: `${import.meta.env.BASE_URL}images/pizza-bbq-chicken.jpg`,
         alt: 'Піца барбекю з куркою, кукурудзою, цибулею та моцарелою',
     },
     {
@@ -36,7 +36,7 @@ export const products = [
         title: '4 сири',
         text: 'Моцарела, чедер, Дорблю, пармезан, вершковий соус і свіжа зелень.',
         price: 285,
-        image: '/images/pizza-four-cheese.jpg',
+        image: `${import.meta.env.BASE_URL}images/pizza-four-cheese.jpg`,
         alt: 'Піца чотири сири з моцарелою, чедером, Дорблю та пармезаном',
         isNew: true,
     },
@@ -45,7 +45,7 @@ export const products = [
         title: 'Потужна',
         text: 'Куряче філе, бекон, моцарела, червона цибуля, кукурудза та соус BBQ.',
         price: 325,
-        image: '/images/pizza-potuzhna.jpg',
+        image: `${import.meta.env.BASE_URL}images/pizza-potuzhna.jpg`,
         alt: 'Піца Потужна з куркою, беконом, кукурудзою, червоною цибулею та соусом BBQ',
         isNew: true,
     },
